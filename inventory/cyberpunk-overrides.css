@@ -1,0 +1,28 @@
+.cyber-button, .cyber-button-small, .cyber-button-big {
+  width: 196px;
+}
+
+.cyber-button-small {
+  width: 227px;
+  z-index: 1;
+}
+
+.cyber-h {
+  margin-left: 200px;
+  width: 70%;
+}
+
+.cyber-banner, .cyber-banner-short {
+  width: 125%;
+}
+
+.cyber-banner-short {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+/* h1.cyber-h width:100% удалено в оригинале -> работает .cyber-h */
+h1.cyber-h {
+  width: 70%;
+}

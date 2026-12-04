@@ -1,7 +1,7 @@
 /*
  * Copyright (c) 2020. shtrih
  */
-class Video {
+export class Video {
     /**
      * @type Array videoURLs
      */

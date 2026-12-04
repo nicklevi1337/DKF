@@ -1,0 +1,81 @@
+.cyber-tile, .cyber-tile-small, .cyber-tile-big {
+  text-align: center;
+  margin-right: 20px;
+}
+
+/* в оригинале у .cyber-tile не было --tile-width */
+.cyber-tile {
+  --tile-width: initial;
+}
+
+.cyber-tile-small {
+  --tile-width: 240px;
+}
+
+.cyber-tile-big {
+  --tile-width: 1000px;
+}
+
+.cyber-banner, .cyber-banner-short {
+  margin-bottom: 25px;
+}
+
+.cyber-banner-short {
+  display: flex;
+  align-items: center;
+}
+
+/* в оригинале эти объявления были удалены */
+.cyber-h::after {
+  background-color: revert;
+}
+
+/* В оригинале у h1/h2.cyber-h не было margin, и работали отступы из index.css страницы.
+   Общий cyberpunk.css их задаёт, поэтому возвращаем отступы страницы явно. */
+.cyber-h.title {
+  margin: 0;
+  margin-bottom: 50px;
+}
+
+.cyber-h.title-second {
+  margin: 0;
+}
+
+.cyber-h.place__title_main {
+  margin: 0;
+}
+
+.cyber-h.place__title_main_evil {
+  margin: 0;
+}
+
+.cyber-h.place__title {
+  margin: 0 auto;
+  margin-bottom: 10px;
+  margin-top: 14px;
+}
+
+.cyber-h.place__title_main_heroes {
+  margin: 0;
+  margin-top: 100px;
+}
+
+.cyber-h.place__title_main_que {
+  margin: 0;
+  margin-top: 100px;
+}
+
+.cyber-h.place__title_main_qroup {
+  margin: 0;
+  margin-top: 100px;
+}
+
+.cyber-h.place__title_main_cas {
+  margin: 0;
+  margin-top: 100px;
+}
+
+.cyber-h.place__title_main_auk {
+  margin: 0;
+  margin-top: 100px;
+}

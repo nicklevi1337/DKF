@@ -1,0 +1,5 @@
+/* Порядок важен: стили страницы, потом общий cyberpunk.css, потом правки к нему.
+   Так было в оригинале, где у каждой страницы была своя копия cyberpunk.css. */
+@import "./index.css";
+@import "/src/styles/cyberpunk.css";
+@import "./cyberpunk-overrides.css";

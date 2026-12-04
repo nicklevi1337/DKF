@@ -2,7 +2,11 @@
  * Copyright (c) 2020. shtrih
  */
 
-function wheelSketch(_p5) {
+import p5 from 'p5/lib/p5.min.js';
+import { Video } from './video.js';
+import { asset } from '../src/lib/asset.js';
+
+export function wheelSketch(_p5) {
     const radius = 160,
         diameter = radius * 2,
         itemsPerScreen = 7,
@@ -12,8 +16,8 @@ function wheelSketch(_p5) {
     ;
     let data = [],
         videosList = [
-            'videos/14278244937910.webm',
-            'videos/14686000376951.webm',
+            asset('wheel/videos/14278244937910.webm'),
+            asset('wheel/videos/14686000376951.webm'),
         ],
         counter,
         counterDelta = 0,
@@ -28,7 +32,8 @@ function wheelSketch(_p5) {
         scaleFactor,
         fontRegular,
         mouseDragEnable = true,
-        touchYPrev = 0
+        touchYPrev = 0,
+        button
     ;
 
     _p5.setData = function (_data) {
@@ -51,7 +56,7 @@ function wheelSketch(_p5) {
     };
 
     _p5.preload = () => {
-        fontRegular = _p5.loadFont('./Oswald-Regular.ttf');
+        fontRegular = _p5.loadFont(asset('wheel/Oswald-Regular.ttf'));
     };
 
     _p5.setup = () => {

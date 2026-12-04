@@ -1,34 +1,8 @@
-@font-face 
-{
-    font-family:BlenderProBook;
-    font-style:normal;
-    font-weight:400;
-    src:url(fonts/BlenderProBook.woff2) format("woff2");
-}
-
-@font-face 
-{
-    font-family: Oxanium;
-    font-style: normal;
-    font-weight: 400;
-    src: url(fonts/Oxanium.woff2) format('woff2');
-}
-
-@font-face 
-{
-    font-family: Cyberpunk;
-    src: url(fonts/Cyberpunk.otf) format('opentype');
-}
-
-
-
-
-
 .root {
     background-color: #2a2c2f;
     font-family: 'BlenderProBook','Arial', 'Oxanium', 'Cyberpunk', serif;
     color      : #e8dfdf;
-    background-image: url("../images/pic-1.gif");
+    background-image: url("/images/pic-1.gif");
     background-attachment: fixed;
     background-size: cover;
 
@@ -204,7 +178,7 @@
     opacity: 1;
     transition: opacity 0.5s;
     margin-right: 10px;
-    background-image: url("./images/иконки-inv.png");
+    background-image: url("/rules/images/%D0%B8%D0%BA%D0%BE%D0%BD%D0%BA%D0%B8-inv.png");
     background-position: center;
     background-repeat: no-repeat;
     background-size: contain;
@@ -223,7 +197,7 @@
     border-radius: 15px;
     font-size    : 20px;
     text-decoration: none;
-    background-image: url("../hpg-inventory/images/007.png");
+    background-image: url("/items/images/007.png");
 
     color: white;
     text-align: center;

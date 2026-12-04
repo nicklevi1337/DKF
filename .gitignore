@@ -1,2 +1,7 @@
+node_modules/
+dist/
 .idea/
-
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db

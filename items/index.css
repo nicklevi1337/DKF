@@ -10,7 +10,7 @@ body {
 	margin: 0 auto;
 	position: relative;
 	background-color: #250738;
-	background-image: url("../history/images/art2.jpg");
+	background-image: url("/history/images/art2.jpg");
 	background-attachment: fixed;
     background-size: cover;
 	color: #20262E;

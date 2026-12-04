@@ -1,28 +1,4 @@
-@font-face 
-{
-    font-family:BlenderProBook;
-    font-style:normal;
-    font-weight:400;
-    src:url(fonts/BlenderProBook.woff2) format("woff2");
-}
-
-@font-face 
-{
-    font-family: Oxanium;
-    font-style: normal;
-    font-weight: 400;
-    src: url(fonts/Oxanium.woff2) format('woff2');
-}
-
-@font-face 
-{
-    font-family: Cyberpunk;
-    src: url(fonts/Cyberpunk.otf) format('opentype');
-}
-
-
-
-@import url(range.css);
+@import "./range.css";
 
 html, body {
 	margin: 0;
@@ -38,7 +14,7 @@ html, body {
 	font-family: 'BlenderProBook','Arial', 'Oxanium', 'Cyberpunk', serif;
 
 	color: #eee;
-	background-image: url("../images/pic-5.jpg");
+	background-image: url("/images/pic-5.jpg");
 	background-position: center;
 	background-repeat: no-repeat;
 	background-size: cover
@@ -417,7 +393,7 @@ padding: 0;
 #item-image .arc {
 	position: absolute;
 	/*background: url(arc2.png) no-repeat 30px center;*/
-	background: url(arc3.png) no-repeat 60px center;
+	background: url("/wheel/arc3.png") no-repeat 60px center;
 	height: 100%;
 	width: 200px;
 }
@@ -436,7 +412,7 @@ padding: 0;
 	padding: 0;
 	width: 30px;
 	height: 44px;
-	background-image: url('../images/rules-2.png');
+	background-image: url("/images/rules-2.png");
 	background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -459,7 +435,7 @@ background-color: rgb(153, 187, 203);
 	margin: 0;
 	padding: 0;
 	width: 45px;
-	background-image: url('../rules/images/иконки-inv.png');
+	background-image: url("/rules/images/%D0%B8%D0%BA%D0%BE%D0%BD%D0%BA%D0%B8-inv.png");
 	background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

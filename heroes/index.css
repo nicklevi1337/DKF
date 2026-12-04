@@ -1,30 +1,3 @@
-@font-face 
-{
-    font-family:BlenderProBook;
-    font-style:normal;
-    font-weight:400;
-    src:url(fonts/BlenderProBook.woff2) format("woff2");
-}
-
-@font-face 
-{
-    font-family: Oxanium;
-    font-style: normal;
-    font-weight: 400;
-    src: url(fonts/Oxanium.woff2) format('woff2');
-}
-
-@font-face 
-{
-    font-family: Cyberpunk;
-    src: url(fonts/Cyberpunk.otf) format('opentype');
-}
-
-
-
-
-
-
 .root {
     --bg: var(--black);
     background-color: var(--black);
@@ -36,7 +9,7 @@
     max-width: 1375px;
     min-width: 320px;
     
-    background-image: url("../heroes/images/дасаска-3.png");
+    background-image: url("/heroes/images/%D0%B4%D0%B0%D1%81%D0%B0%D1%81%D0%BA%D0%B0-3.png");
     
 }
 
@@ -56,7 +29,6 @@
     align-items: center;
     min-width: 325px;
 }
-
 
 .element__button{
 all: unset;
@@ -90,7 +62,6 @@ all: unset;
 
 }
 
-
 .heroes {
     display: flex;
     flex-wrap: wrap;
@@ -101,7 +72,7 @@ all: unset;
     row-gap: 145px;
     
 }
-.heroes__bob {
+.heroes__card {
    
     padding: 5px 10px;
     background: rgba(136, 5, 224, 0.8);
@@ -116,191 +87,19 @@ all: unset;
     align-items: flex-end;
     justify-content: space-around;
     margin-bottom: 20px;
-background-color: rgba(184, 40, 40, 0.9);
+    background-color: var(--card-color, rgba(184, 40, 40, 0.9));
     width: 200px;
     height: 200px;
-    background-image: url("./images/bob-3.png");
+    background-image: var(--card-image);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
     opacity: 1;
     transition: opacity 0.5s;
 }
-.heroes__miron {
-    padding: 5px 10px;
-    background: rgba(136, 5, 224, 0.8);
-    border-radius: 15px;
-    font-size: 20px;
-    box-shadow: 1px 1px 0 #bbb;
-    text-decoration: none;
-    font-weight: bold;
-
-    color: rgb(251, 255, 0);
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-around;
-    background-color: rgba(184, 40, 40, 0.9);
-    margin-bottom: 20px;
-    width: 200px;
-    height: 200px;
-    background-image: url("./images/miron-2.png");
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    opacity: 1;
-    transition: opacity 0.5s;
-}
-.heroes__musheg {
-    padding: 5px 10px;
-    background: rgba(136, 5, 224, 0.8);
-    border-radius: 15px;
-    font-size: 20px;
-    box-shadow: 1px 1px 0 #bbb;
-    text-decoration: none;
-    color: rgb(251, 255, 0);
-    font-weight: bold;
-
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-around;
-    margin-bottom: 20px;
-    background-color: rgba(184, 40, 40, 0.9);
-    width: 200px;
-    height: 200px;
-    background-image: url("./images/musheg.png");
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    opacity: 1;
-    transition: opacity 0.5s;
-}
-.heroes__sanya {
-    padding: 5px 10px;
-    background: rgba(136, 5, 224, 0.8);
-    border-radius: 15px;
-    font-size: 20px;
-    box-shadow: 1px 1px 0 #bbb;
-    text-decoration: none;
-    color: rgb(251, 255, 0);
-    font-weight: bold;
-
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-around;
-    margin-bottom: 20px;
-    background-color: rgba(184, 40, 40, 0.9);
-    width: 200px;
-    height: 200px;
-    background-image: url("./images/sanya-2.png");
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    opacity: 1;
-    transition: opacity 0.5s;
-}
-.heroes__max {
-    padding: 5px 10px;
-    background: rgba(136, 5, 224, 0.8);
-    border-radius: 15px;
-    font-size: 20px;
-    box-shadow: 1px 1px 0 #bbb;
-    text-decoration: none;
-    color: rgb(251, 255, 0);
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-around;
-    font-weight: bold;
-    margin-bottom: 20px;
-    background-color: rgba(184, 40, 40, 0.9);
-    width: 200px;
-    height: 200px;
-    background-image: url("./images/max-3.png");
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    opacity: 1;
-    transition: opacity 0.5s;
-}
-.heroes__kuka {
-    padding: 5px 10px;
-    background: rgba(136, 5, 224, 0.8);
-    border-radius: 15px;
-    font-size: 20px;
-    box-shadow: 1px 1px 0 #bbb;
-    text-decoration: none;
-    color: rgb(251, 255, 0);
-    font-weight: bold;
-
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-around;
-    margin-bottom: 20px;
-    background-color: rgb(255, 0, 0);
-    width: 200px;
-    height: 200px;
-    background-image: url("./images/kuka-2.png");
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    opacity: 1;
-    transition: opacity 0.5s;
-}
-
-.heroes__alan {
-    padding: 5px 10px;
-    background: rgba(136, 5, 224, 0.8);
-    border-radius: 15px;
-    font-size: 20px;
-    box-shadow: 1px 1px 0 #bbb;
-    text-decoration: none;
-    color: rgb(251, 255, 0);
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-around;
-    margin-bottom: 20px;
-    background-image: url("");
-    width: 200px;
-    height: 200px;
-    background-color: rgb(255, 0, 0);
-    background-image: url("./images/alan.png");
-
-    font-weight: bold;
-
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    opacity: 1;
-    transition: opacity 0.5s;
-}
-
-
-.heroes__kuka:hover {
+.heroes__card:hover {
     opacity: 0.8;
 }
-.heroes__bob:hover {
-    opacity: 0.8;
-}
-
-.heroes__miron:hover {
-    opacity: 0.8;
-}
-
-.heroes__musheg:hover {
-    opacity: 0.8;
-}
-
-.heroes__sanya:hover {
-    opacity: 0.8;
-}
-
-.heroes__max:hover {
-    opacity: 0.8;
-}
-
-.heroes__alan:hover {
-    opacity: 0.8;
-}
-
 
 .popup{
     margin: 0 auto;
@@ -331,8 +130,6 @@ background-color: rgba(184, 40, 40, 0.9);
     height: 100%;
     
 }
-
-
 
 .popup_opened {
     opacity: 1;
@@ -416,7 +213,7 @@ animation: cyber-glitch-0 5s linear infinite;
     width: 20px;
     height: 20px;
     transition: opacity ease-in-out 0.3s;
-    background-image: url("../images/Close\ Icon.svg");
+    background-image: url("/images/close-icon.svg");
     cursor: pointer;
 }
 
@@ -427,7 +224,6 @@ animation: cyber-glitch-0 5s linear infinite;
 .popup__close:active {
     opacity: 1;
 }
-
 
 .popup__stats-age{
     margin: 0;
@@ -466,7 +262,6 @@ animation: cyber-glitch-0 5s linear infinite;
 
     border-bottom: 1px solid #000000;
 }
-
 
 .popup__stats-age_span{
     margin: 0;
